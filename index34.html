@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="Pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+     
+     const usuario = { 
+        nome: "João",
+        idade: 17,
+        habilidades:["javaScript", "Html", "Css"]
+     };
+     console.log("--- Objeto Principal ---\n")
+     console.log(usuario);
+     console.log("Tipo de dados", typeof usuario )
+
+     const usuarioText = JSON.stringify(usuario);
+     const usuarioFormatado = JSON.stringify(usuario, null, 2); 
+     console.log ("\n--- String JSON Formatada e Legível ---");
+     console.log (usuarioFormatado)
+
+
+     
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="Pt-Br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo 1</title>
+</head>
+<body>
+
+<script>
+
+var frutaFavorita = 'maca'; 
+
+function definirFrutaLocal() {
+
+  
+   console.log("Dentro da função, minha fruta favorita é: " + frutaFavorita);
+
+   var frutaTemporaria = 'banana';
+
+    console.log("Dentro da função, a fruta temporaria é: " + frutaTemporaria);
+
+}
+
+console.log("No escopo global, a fruta favorita é: " + frutaFavorita);
+
+definirFrutaLocal();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+    function esperar(milisegundos) {
+        return new Promise(resolve => setTimeout(resolve, milisegundos));
+    }
+
+      
+
+    async function executarOperacaoAssincrona() {
+        console.log("Início da operação assíncrona...");
+        console.log("Vou esperar 3 segundos...");
+        await esperar(3000);
+
+        console.log("Esperei 3 segundos. A operação terminou!");
+        return "Resultado concluído";
+    }
+    console.log("Iniciando o script principal...");
+
+    executarOperacaoAssincrona().then(resultado => {
+        console.log("Resultado final recebido:", resultado);
+    });
+    console.log("O script principal continua rodando imediatamente sem esperar o await.");
+    
+    </script>
+
+
+
+</body>
+</html>
+
+
+
+
+
+
